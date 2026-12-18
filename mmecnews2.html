@@ -14,12 +14,16 @@
     'ad_personalization': 'denied',
     'wait_for_update': 500
   });
-  function readAnalyticsChoice() {
-    try { return localStorage.getItem('mdhiAnalytics'); }
-    catch (error) { return null; }
-  }
-  if (readAnalyticsChoice() === 'granted') {
-    gtag('consent', 'update', {'analytics_storage': 'granted'});
+  const mdhiAnalyticsChoice = (function () {
+    try {
+      const choice = localStorage.getItem('mdhiAnalytics');
+      return choice === 'granted' || choice === 'denied' ? choice : null;
+    } catch (error) {
+      return null;
+    }
+  }());
+  if (mdhiAnalyticsChoice) {
+    gtag('consent', 'update', {'analytics_storage': mdhiAnalyticsChoice});
   }
 </script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-GDC34QEKTX"></script>

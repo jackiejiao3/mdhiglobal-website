@@ -13,7 +13,7 @@
       <button type="button" value="granted">Accept</button>
       <button type="button" value="denied">Reject</button>
     </div>`;
-  banner.hidden = ['granted', 'denied'].includes(readAnalyticsChoice());
+  banner.hidden = Boolean(mdhiAnalyticsChoice);
   document.body.appendChild(banner);
 
   function choose(value) {
