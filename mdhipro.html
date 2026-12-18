@@ -7,6 +7,31 @@ Purchase Now: https://themeforest.net/user/gsrthemes9
 -->
 <html lang="en">
 <head>
+<!-- Google tag (gtag.js) with Consent Mode -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    'analytics_storage': 'denied',
+    'ad_storage': 'denied',
+    'ad_user_data': 'denied',
+    'ad_personalization': 'denied',
+    'wait_for_update': 500
+  });
+  function readAnalyticsChoice() {
+    try { return localStorage.getItem('mdhiAnalytics'); }
+    catch (error) { return null; }
+  }
+  if (readAnalyticsChoice() === 'granted') {
+    gtag('consent', 'update', {'analytics_storage': 'granted'});
+  }
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GDC34QEKTX"></script>
+<script>
+  gtag('js', new Date());
+  gtag('config', 'G-GDC34QEKTX');
+</script>
+
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -287,6 +312,8 @@ Purchase Now: https://themeforest.net/user/gsrthemes9
     <link rel="stylesheet" type="text/css" href="js/progressbar/pbar.css">
 <link rel="stylesheet" href="css/group-header.css">
 <link rel="stylesheet" href="css/contact-cta.css">
+<link rel="stylesheet" href="css/cookies.css">
+<script defer src="js/cookies.js"></script>
 </head>
 
 
@@ -793,6 +820,7 @@ Purchase Now: https://themeforest.net/user/gsrthemes9
 
 </div>
 
+<div class="privacy-links"><a href="privacy.html">Privacy Policy</a> <a href="#cookie-preferences" id="cookie-settings">Cookie Settings</a></div>
 </footer><!-- end footer -->
 
 <a href="#" class="scrollup">Scroll</a><!-- end scroll to top of the page-->

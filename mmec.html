@@ -1,13 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google tag (gtag.js) with Consent Mode -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    'analytics_storage': 'denied',
+    'ad_storage': 'denied',
+    'ad_user_data': 'denied',
+    'ad_personalization': 'denied',
+    'wait_for_update': 500
+  });
+  function readAnalyticsChoice() {
+    try { return localStorage.getItem('mdhiAnalytics'); }
+    catch (error) { return null; }
+  }
+  if (readAnalyticsChoice() === 'granted') {
+    gtag('consent', 'update', {'analytics_storage': 'granted'});
+  }
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GDC34QEKTX"></script>
+<script>
+  gtag('js', new Date());
+  gtag('config', 'G-GDC34QEKTX');
+</script>
+
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="refresh" content="0; url=abtmdhi.html">
   <link rel="canonical" href="https://mdhiglobal.com/abtmdhi.html">
   <title>About MDHI | Modern Heavy Industries</title>
+<link rel="stylesheet" href="css/cookies.css">
+<script defer src="js/cookies.js"></script>
 </head>
 <body>
   <p>Please visit <a href="abtmdhi.html">About MDHI</a>.</p>
+<footer><div class="privacy-links"><a href="privacy.html">Privacy Policy</a> <a href="#cookie-preferences" id="cookie-settings">Cookie Settings</a></div>
+</footer>
 </body>
 </html>
