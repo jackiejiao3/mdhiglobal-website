@@ -9,6 +9,35 @@ Theme: Construct - Construction HTML5 Template
 <html lang="en">
 
 <head>
+<!-- Google tag (gtag.js) with Consent Mode -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    'analytics_storage': 'denied',
+    'ad_storage': 'denied',
+    'ad_user_data': 'denied',
+    'ad_personalization': 'denied',
+    'wait_for_update': 500
+  });
+  const mdhiAnalyticsChoice = (function () {
+    try {
+      const choice = localStorage.getItem('mdhiAnalytics');
+      return choice === 'granted' || choice === 'denied' ? choice : null;
+    } catch (error) {
+      return null;
+    }
+  }());
+  if (mdhiAnalyticsChoice) {
+    gtag('consent', 'update', {'analytics_storage': mdhiAnalyticsChoice});
+  }
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GDC34QEKTX"></script>
+<script>
+  gtag('js', new Date());
+  gtag('config', 'G-GDC34QEKTX');
+</script>
+
 
     <meta charset="utf-8">
 
@@ -114,6 +143,8 @@ Theme: Construct - Construction HTML5 Template
 
 <link rel="stylesheet" href="css/group-header.css">
 <link rel="stylesheet" href="css/contact-cta.css">
+<link rel="stylesheet" href="css/cookies.css">
+<script defer src="js/cookies.js"></script>
 </head>
 
 
@@ -392,6 +423,7 @@ Investigation Nos. 701-TA-616-617 and 731-TA-1432-1434 (Final)</p>
 
 </div>
 
+<div class="privacy-links"><a href="privacy.html">Privacy Policy</a> <a href="#cookie-preferences" id="cookie-settings">Cookie Settings</a></div>
 </footer><!-- end footer -->
 
 <a href="#" class="scrollup">Scroll</a><!-- end scroll to top of the page-->
