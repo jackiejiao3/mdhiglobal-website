@@ -3,12 +3,30 @@
 	if($('.top-bar').length>0)
 		var t = $('.top-bar').height();
 	else t=0;
-	$('.header-section .arrow').click(function(){
+	$('.header-section .arrow:not(.contact-nav-toggle)').click(function(){
 
 		if($(this).parent().hasClass('hover')){
 			$(this).parent().removeClass("hover");
 		}else{
 			$(this).parent().addClass("hover");
+		}
+	});
+	// The CONTACT link remains a link; its adjacent button controls its submenu.
+	$('.contact-nav-toggle').on('click', function () {
+		var button = $(this);
+		var opened = button.attr('aria-expanded') !== 'true';
+		button.attr('aria-expanded', String(opened));
+		button.parent().toggleClass('hover', opened);
+	});
+	$('.contact-nav').on('keydown', function (event) {
+		if (event.key === 'Escape') {
+			$(this).removeClass('hover');
+			$(this).children('.contact-nav-toggle').attr('aria-expanded', 'false').trigger('focus');
+		}
+	});
+	$('.contact-nav').on('focusout', function (event) {
+		if (!this.contains(event.relatedTarget)) {
+			$(this).removeClass('hover').children('.contact-nav-toggle').attr('aria-expanded', 'false');
 		}
 	});
 	$('.search-parent > a').click(function(){

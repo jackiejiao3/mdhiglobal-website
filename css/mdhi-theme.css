@@ -1,0 +1,66 @@
+
+/* Shared MDHI visual tokens; loaded after page styles. */
+:root {
+ --mdhi-header:#1f1f1b; --mdhi-nav-text:#e6dcc7; --mdhi-nav-hover:#c6a15b; --mdhi-nav-active:#c6a15b;
+ --mdhi-dropdown:#242622; --mdhi-dropdown-text:#f7f4ec;
+ --mdhi-primary:#c6a15b; --mdhi-primary-text:#171717; --mdhi-primary-hover:#d8b878;
+ --mdhi-secondary-border:#70552c; --mdhi-secondary-text:#533f22;
+ --mdhi-heading:#142a3b; --mdhi-body:#303a40; --mdhi-muted:#59636a; --mdhi-accent:#b89552;
+ --mdhi-font:'Open Sans',Arial,sans-serif;
+}
+body { font-family:var(--mdhi-font); color:var(--mdhi-body); }
+.header-section { background:var(--mdhi-header) !important; }
+.header-section #menu > ul > li > a { color:var(--mdhi-nav-text) !important; font-family:var(--mdhi-font);font-size:15px;font-weight:500; }
+.header-section #menu > ul > li:hover > a,
+.header-section #menu > ul > li.hover > a { background:rgba(198,161,91,.08) !important; color:var(--mdhi-nav-hover) !important; }
+.header-section #menu > ul > li.is-current-nav > a { color:var(--mdhi-nav-active) !important; box-shadow:inset 0 -2px var(--mdhi-nav-active); }
+.header-section #menu > ul > li > ul { background:var(--mdhi-dropdown) !important; }
+.header-section #menu > ul > li > ul a { color:var(--mdhi-dropdown-text) !important; font:500 13px/1.5 var(--mdhi-font); }
+.header-section #menu a:focus-visible,.header-section button:focus-visible { outline:3px solid var(--mdhi-accent) !important; outline-offset:-3px; }
+.header-section #menu > ul > li > a:before { border-top-color:var(--mdhi-accent); }
+:is(.faq-button,.quote-link,.quote-form button,.site-contact-cta a,.about-button) {
+ box-sizing:border-box; background:var(--mdhi-primary) !important; color:var(--mdhi-primary-text) !important;
+ padding:15px 22px; border:1px solid var(--mdhi-primary); border-radius:2px; font:700 14px/1.4 var(--mdhi-font);
+ text-decoration:none !important;
+}
+:is(.faq-button,.quote-link,.quote-form button,.site-contact-cta a,.about-button):hover { background:var(--mdhi-primary-hover) !important; border-color:var(--mdhi-primary-hover); }
+:is(.faq-button,.quote-link,.quote-form button,.site-contact-cta a,.about-button):focus-visible { outline:3px solid var(--mdhi-accent) !important; outline-offset:4px; }
+.faq-actions a { font:700 14px/1.4 var(--mdhi-font); border-radius:2px; padding:15px 22px; }
+.faq-actions a:first-child { background:var(--mdhi-primary); color:var(--mdhi-primary-text); }
+.faq-actions a+a { border:1px solid #e6dcc7; color:#fff; }
+.faq-page h1,.about-mdhi h1,.contact-page h1 { font-family:var(--mdhi-font); font-size:clamp(36px,4.5vw,62px); line-height:1.12; }
+.faq-page h2,.about-mdhi h2,.contact-page h2 { font-family:var(--mdhi-font); font-size:clamp(27px,3vw,40px); line-height:1.2; }
+.faq-snapshot h2 { font-size:28px; }
+.faq-page h3,.about-mdhi h3,.contact-page h3 { font-family:var(--mdhi-font); font-size:22px; line-height:1.3; }
+footer p,footer a { font-family:var(--mdhi-font) !important; font-size:14px !important; line-height:1.6; }
+@media(max-width:1000px) {
+ .header-section #menu > ul { background:var(--mdhi-header); }
+ .header-section #menu > ul li { border-color:#42453e; }
+}
+
+/* Match the original tab padding; give the original six links sufficient room. */
+@media(min-width:1001px) {
+ .header-section.group-aligned-nav .mod-menu>.row {display:flex;align-items:center}
+ .header-section.group-aligned-nav .mod-menu>.row>div:first-child {flex:0 0 190px;width:190px}
+ .header-section.group-aligned-nav .mod-menu>.row>div:last-child {flex:1;min-width:0;width:auto}
+ .header-section #menu>ul {display:flex;flex-wrap:nowrap}
+ .header-section #menu>ul>li {float:none;flex:0 0 auto}
+ .header-section #menu>ul>li>a {padding:30px 21px 30px 16px}
+ .header-section #menu>ul>.contact-nav>a {padding-right:31px}
+}
+.header-section #menu>ul>li>ul a:hover {background:rgba(198,161,91,.16) !important;color:#f7f4ec !important}
+:is(.animated-button.thar-one,.animated-button.thar-yellow,.mdhi-jump-links a:first-child,.mdhi-line-card__link) {background:var(--mdhi-primary) !important;color:var(--mdhi-primary-text) !important;border-color:var(--mdhi-primary) !important}
+:is(.animated-button.thar-one,.animated-button.thar-yellow):hover {background:var(--mdhi-primary-hover) !important;color:#171717 !important}
+.faq-actions a+a:hover {background:rgba(198,161,91,.16)}
+:is(.site-contact-cta a,.quote-form button,.quote-link) {gap:20px}
+
+.animated-button.thar-one:before,.animated-button.thar-yellow:before {background:var(--mdhi-primary-hover) !important}
+/* The legacy mod-menu floated to its content width; flex children need its full width. */
+@media(min-width:1001px) {
+ .header-section.group-aligned-nav .mod-menu {float:none;width:100%}
+ .header-section.group-aligned-nav .mod-menu>.row {width:100%}
+}
+@media(max-width:1000px) {
+ .header-section.group-aligned-nav #menu {margin-left:0;margin-right:0;width:100%;box-sizing:border-box}
+ .header-section.group-aligned-nav #menu>ul {width:100%}
+}

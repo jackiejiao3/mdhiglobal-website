@@ -79,3 +79,21 @@
 
 /* Align every social control on the same center line. */
 .topbar.group-affiliation-topbar .group-social-icons{align-items:center;line-height:1;height:24px}.topbar.group-affiliation-topbar .group-social-icons>a{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;line-height:1;vertical-align:middle;padding:0;margin:0}.topbar.group-affiliation-topbar .group-social-icons>a>i{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;padding:0;margin:0;line-height:1;vertical-align:middle;font-size:11px}
+
+/* CONTACT dropdown uses the shared menu layout with an operable toggle. */
+.header-section .contact-nav > a:before { display: none; }
+.header-section .contact-nav-toggle { border: 0; padding: 0; cursor: pointer; }
+.header-section .contact-nav a:focus-visible,
+.header-section .contact-nav-toggle:focus-visible { outline: 3px solid #cc9933 !important; outline-offset: -3px; }
+@media (min-width: 1001px) {
+  .header-section .contact-nav > a { padding-right: 31px; }
+  .header-section .contact-nav-toggle { position: absolute; z-index: 2; right: 3px; top: 50%; transform: translateY(-50%); width: 24px; height: 36px; background: transparent; }
+  .header-section .contact-nav-toggle:before { content: ""; position: absolute; top: 15px; left: 7px; border: 5px solid transparent; border-top-color: #c8b897; }
+  .header-section .contact-nav:hover > .contact-nav-toggle:before { border-top-color: #fff; }
+  .header-section .contact-nav > ul { left: auto; right: 0; }
+  .header-section .contact-nav.hover > ul { opacity: 1; max-height: 2000px; overflow: visible; }
+  .header-section .contact-nav.hover > ul > li { overflow: visible; }
+}
+@media (max-width: 1000px) {
+  .header-section #menu > ul .contact-nav .contact-nav-toggle { display: block; }
+}
