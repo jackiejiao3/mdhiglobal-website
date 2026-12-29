@@ -54,7 +54,7 @@
 .mdhi-project-gallery__dots { position: absolute; bottom: 16px; left: 24px; display: flex; gap: 7px; }
 .mdhi-project-gallery__dot { width: 9px; height: 9px; padding: 0; border: 1px solid #fff; border-radius: 50%; background: transparent; cursor: pointer; }
 .mdhi-project-gallery__dot[aria-current="true"] { background: var(--mdhi-yellow); border-color: var(--mdhi-yellow); }
-.mdhi-structural-explorer { display: grid; grid-template-columns: minmax(250px, .82fr) minmax(0, 1.7fr); border: 1px solid var(--mdhi-line); background: #fff; box-shadow: 0 14px 38px rgba(21,45,66,.07); }
+.mdhi-structural-explorer { display: grid; grid-template-columns: minmax(250px, .82fr) minmax(0, 1.7fr); border: 1px solid var(--mdhi-line); background: var(--mdhi-paper); box-shadow: 0 14px 38px rgba(21,45,66,.07); }
 .mdhi-category-menu { padding: 14px; background: var(--mdhi-navy); }
 .mdhi-category-button { display: flex; width: 100%; gap: 13px; align-items: flex-start; padding: 17px 14px; border: 0; border-bottom: 1px solid rgba(255,255,255,.13); background: transparent; color: rgba(255,255,255,.76); font: inherit; font-size: 14px; font-weight: 700; line-height: 1.4; text-align: left; cursor: pointer; }
 .mdhi-category-button:hover, .mdhi-category-button:focus-visible { color: #fff; background: rgba(255,255,255,.08); outline: none; }
@@ -99,10 +99,10 @@
     .mdhi-hero__lead { font-size: 17px; }
     .mdhi-product-lines, .mdhi-structural { padding: 68px 0; }
     .mdhi-structural-explorer { display: none; }
-    .mdhi-mobile-accordion { display: block; border: 1px solid var(--mdhi-line); background: #fff; }
+    .mdhi-mobile-accordion { display: block; border: 1px solid var(--mdhi-line); background: var(--mdhi-paper); }
     .mdhi-mobile-accordion details { border-bottom: 1px solid var(--mdhi-line); }
     .mdhi-mobile-accordion details:last-child { border-bottom: 0; }
-    .mdhi-mobile-accordion > details > summary { display: flex; gap: 12px; align-items: flex-start; padding: 17px 18px; color: var(--mdhi-navy); font-size: 14px; font-weight: 800; line-height: 1.4; cursor: pointer; }
+    .mdhi-mobile-accordion > details > summary { display: flex; gap: 12px; align-items: flex-start; padding: 21px 18px; color: var(--mdhi-navy); font-size: 14px; font-weight: 800; line-height: 1.4; cursor: pointer; }
     .mdhi-mobile-accordion > details > summary::marker { color: var(--mdhi-yellow); }
     .mdhi-mobile-accordion .mdhi-detail-panel { display: block; padding: 4px 18px 28px; }
     .mdhi-mobile-accordion .mdhi-detail-panel[hidden] { display: block; }
@@ -117,36 +117,36 @@
 }
 
 /* Structural steel detail — reference-inspired presentation */
-.mdhi-structural { padding: 34px 0; background: #edf0f2; }
+.mdhi-structural { padding: 34px 0; background: var(--mdhi-paper); }
 .mdhi-product-lines > .mdhi-page-container,
 .mdhi-structural > .mdhi-page-container { width: min(1180px, calc(100% - 40px)); }
 .mdhi-structural > .mdhi-page-container > .mdhi-section-heading { display: none; }
-.mdhi-structural-explorer { grid-template-columns: minmax(330px, 29%) minmax(0, 71%); overflow: hidden; border: 0; border-radius: 5px; background: #fff; box-shadow: 0 16px 44px rgba(6, 28, 49, .13); }
-.mdhi-category-menu { position: relative; display: flex; min-height: 100%; flex-direction: column; padding: 42px 34px 30px; overflow: hidden; background: linear-gradient(160deg, #072644, #041f37); }
+.mdhi-structural-explorer { grid-template-columns: minmax(330px, 29%) minmax(0, 71%); overflow: hidden; border: 0; border-radius: 0; background: var(--mdhi-paper); box-shadow: none; }
+.mdhi-category-menu { position: relative; display: flex; min-height: 100%; flex-direction: column; padding: 42px 34px 30px; overflow: hidden; background: var(--mdhi-deep-blue); }
 .mdhi-category-menu::after { content: ""; position: absolute; right: -130px; bottom: -100px; width: 360px; height: 360px; border: 54px solid rgba(255,255,255,.025); transform: rotate(35deg); pointer-events: none; }
 .mdhi-category-menu__header, .mdhi-category-menu__footer, .mdhi-category-button { position: relative; z-index: 1; }
-.mdhi-category-menu__header { margin: 0 18px 24px; }
+.mdhi-category-menu__header { margin: 0 14px 32px; }
 .mdhi-category-menu__eyebrow { margin: 0 0 11px; color: #d5a23d; font-size: 16px; font-weight: 800; letter-spacing: .02em; text-transform: uppercase; }
 .mdhi-category-menu__header h3 { margin: 0; color: #fff; font-size: clamp(23px, 1.9vw, 30px); font-weight: 700; line-height: 1.2; }
 .mdhi-category-button { align-items: center; min-height: 82px; gap: 14px; padding: 15px 14px; border-bottom-color: rgba(255,255,255,.18); border-radius: 0; color: #fff; font-size: 15px; line-height: 1.38; }
 .mdhi-category-button[aria-selected="true"] { margin: 0; border-bottom-color: transparent; border-radius: 7px; background: linear-gradient(105deg, #c8942d, #d9ac4a); color: #fff; box-shadow: 0 8px 22px rgba(0,0,0,.18); }
 .mdhi-category-button__number { min-width: 32px; color: #fff; font-size: 22px; letter-spacing: 0; }
 .mdhi-category-button[aria-selected="true"] .mdhi-category-button__number { color: #fff; }
-.mdhi-category-button__label { flex: 1 1 auto; }
+.mdhi-category-button__label { flex:1 1 auto;min-width:0;font-size:clamp(16px,1.3vw,18px);line-height:1.48;text-wrap:pretty }
 .mdhi-category-button__arrow { flex: 0 0 auto; color: rgba(255,255,255,.78); font-size: 25px; font-weight: 300; }
 .mdhi-category-menu__footer { display: flex; align-items: center; gap: 15px; margin: auto 18px 0; padding-top: 28px; border-top: 1px solid rgba(211,160,57,.7); color: #fff; font-size: 14px; font-weight: 700; line-height: 1.45; }
 .mdhi-category-menu__footer i { color: #d3a039; font-size: 34px; }
 .mdhi-category-menu__footer img { display: block; flex: 0 0 38px; width: 38px; height: 38px; object-fit: contain; }
 .mdhi-category-menu__footer small { display: block; color: rgba(255,255,255,.8); font-size: 12px; font-weight: 600; }
-.mdhi-detail-panel { padding: 38px 54px 42px; background: #fff; }
-.mdhi-detail-panel h3 { position: relative; margin: 0 0 42px; color: #071943; font-size: clamp(28px, 2.7vw, 41px); font-weight: 700; letter-spacing: -.015em; line-height: 1.16; }
+.mdhi-detail-panel { padding: 38px 54px 42px; background: var(--mdhi-paper); }
+.mdhi-detail-panel h3 { position: relative; margin: 0 0 42px; color: var(--mdhi-deep-blue); font-size: clamp(28px, 2.7vw, 41px); font-weight: 700; letter-spacing: -.015em; line-height: 1.16; }
 .mdhi-detail-panel h3::after { content: ""; position: absolute; left: 0; bottom: -25px; width: 67px; height: 4px; border-radius: 4px; background: #c99730; }
 .mdhi-detail-intro { max-width: 880px; margin: 0 0 26px; color: #303846; font-size: 15px; line-height: 1.7; }
 .mdhi-capability-note { margin: 0 0 26px; padding: 18px 20px; border-left: 4px solid #c99730; background: #f7f8f9; color: #303846; }
-.mdhi-capability-note h4 { margin: 0 0 6px; color: #071943; font-size: 15px; font-weight: 700; }
+.mdhi-capability-note h4 { margin: 0 0 6px; color: var(--mdhi-deep-blue); font-size: 15px; font-weight: 700; }
 .mdhi-capability-note p { margin: 0; font-size: 14px; line-height: 1.65; }
 .mdhi-project-gallery { margin-bottom: 32px; overflow: hidden; border: 0; border-radius: 10px; box-shadow: 0 8px 20px rgba(12, 31, 51, .18); }
-.mdhi-related-lines { padding: 78px 0 84px; background: #fff; }
+.mdhi-related-lines { padding: 78px 0 84px; background: var(--mdhi-paper); }
 .mdhi-related-lines .mdhi-section-heading { max-width: 820px; margin-bottom: 30px; }
 .mdhi-related-lines .mdhi-section-heading h2 { font-size: clamp(28px, 3vw, 38px); font-weight: 700; }
 .mdhi-related-lines__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
@@ -171,7 +171,7 @@
 .mdhi-detail-panel h4 { color: #07152f; font-size: 15px; font-weight: 700; letter-spacing: 0; }
 .mdhi-detail-list { margin-left: -28px; padding-left: 20px; color: #283445; font-size: 13px; line-height: 1.75; }
 .mdhi-faq { margin: 0; padding: 20px 24px; border: 1px solid #e0e4e8; border-radius: 8px; background: #f8fafb; }
-.mdhi-faq summary { color: #071943; }
+.mdhi-faq summary { color: var(--mdhi-deep-blue); }
 
 @media (max-width: 1180px) {
     .mdhi-structural-explorer { grid-template-columns: 330px minmax(0, 1fr); }
@@ -229,22 +229,22 @@
 body .mdhi-products-page .mdhi-hero .mdhi-eyebrow {color:#ffe0a0!important}
 .mdhi-products-page .mdhi-category-button:is(:hover,:focus-visible),
 .mdhi-products-page .mdhi-mobile-accordion summary:is(:hover,:focus-visible) {
-  background:#224460!important;color:white;box-shadow:inset 4px 0 #efc164
+  background:#284d6a!important;color:white;box-shadow:inset 4px 0 #efc164
 }
 .mdhi-products-page .mdhi-category-button[aria-selected=true],
-.mdhi-products-page .mdhi-mobile-accordion details[open]>summary {background:#d4a74e;color:#101f2d}
+.mdhi-products-page .mdhi-mobile-accordion details[open]>summary {background:#e6bf70;color:#171c1e;box-shadow:none;border-radius:0}
 .mdhi-products-page .mdhi-category-button[aria-selected=true] span {color:inherit}
 .mdhi-products-page .mdhi-category-button[aria-selected=true]:is(:hover,:focus-visible) {background:#f0cc81!important;color:#142a3b}
-.mdhi-products-page .mdhi-category-button:focus-visible,.mdhi-mobile-accordion summary:focus-visible {outline:2px solid white;outline-offset:-5px}
+.mdhi-products-page .mdhi-category-button:focus-visible,.mdhi-mobile-accordion summary:focus-visible {outline:2px solid currentColor;outline-offset:-5px}
 body .mdhi-products-page :is(.mdhi-category-button,.mdhi-mobile-accordion summary,.mdhi-jump-links a,.folio-controls button,.mdhi-project-gallery button):active {
   background:#ffe4a4!important;color:#101c27!important;box-shadow:inset 0 -4px #9d7224
 }
 .mdhi-products-page .mdhi-jump-links a:is(:hover,:focus-visible) {background:white!important;color:#132638!important}
 .mdhi-products-page .mdhi-detail-panel[hidden]:not(.mdhi-mobile-accordion *) {display:none}
 .project-book .mdhi-detail-panel {min-width:0;scroll-margin-top:100px}
-.project-book .mdhi-detail-panel h2 {margin:0 0 24px;padding-bottom:18px;border-bottom:1px solid #d7dde1;color:#071943;font:700 clamp(23px,5cqw,38px)/1.16 var(--mdhi-font);letter-spacing:-.02em}
+.project-book .mdhi-detail-panel h2 {margin:0 0 24px;padding-bottom:18px;border-bottom:1px solid #d7dde1;color:var(--mdhi-deep-blue);font:700 clamp(23px,5cqw,38px)/1.16 var(--mdhi-font);letter-spacing:-.02em}
 .project-book .mdhi-category-button {height:90px}
-.project-book .folio-stage {display:grid;grid-template-columns:54% 1fr;align-items:start;gap:5%;margin-bottom:22px}
+.project-book .folio-stage {display:grid;grid-template-columns:56% 1fr;align-items:start;gap:4%;margin-bottom:22px}
 .project-book .folio-controls[hidden], .project-book .folio-strip[hidden] {display:none}
 .project-book .folio-stage .project-capacity,
 .project-book .folio-strip .project-capacity {
@@ -267,7 +267,7 @@ body .mdhi-products-page :is(.mdhi-category-button,.mdhi-mobile-accordion summar
 .project-book .folio-details dl {align-self:start}
 .project-book .folio-details dd,.project-book .folio-strip button span {text-align:left;word-spacing:normal;text-wrap:pretty}
 .project-book .mdhi-detail-panel {container-type:inline-size}
-.project-book .mdhi-detail-panel h2 {text-align:left;text-wrap:balance;min-height:calc(2.32em + 19px);display:flex;align-items:center}
+.project-book .mdhi-detail-panel h2 {text-align:left;text-wrap:balance;display:flex;align-items:center}
 .project-book .folio-feature {align-self:start}
 .project-book .folio-strip button>img {flex:none}
 @container (max-width:530px) {
@@ -292,7 +292,7 @@ body .mdhi-products-page :is(.mdhi-category-button,.mdhi-mobile-accordion summar
   .project-book .mdhi-structural-explorer {display:block}
   .project-book .mdhi-category-menu {display:flex;padding:22px 14px}
   .project-book .mdhi-category-menu__header {margin:0 12px 12px}
-  .project-book .mdhi-category-button {min-height:68px;height:68px;padding:6px 10px;gap:6px}
+  .project-book .mdhi-category-button {min-height:68px;height:auto;padding:16px 10px;gap:6px}
   .project-book .mdhi-detail-panel {padding:26px 16px}
   .project-book .folio-strip button {flex-basis:52%}
 }
@@ -312,4 +312,21 @@ body .unified-enquiry .unified-enquiry-actions a span[aria-hidden] {font:400 22p
 body .unified-enquiry .unified-enquiry-actions a:active {background:#ffe4a4!important;color:#101c27!important;box-shadow:inset 0 -3px #937032}
 @media(max-width:550px) {
   body .unified-enquiry .unified-enquiry-actions {grid-template-columns:1fr}
+}
+
+.mdhi-products-page .mdhi-category-menu::after {content:none}
+.mdhi-products-page .mdhi-category-menu__header h3 {color:#fff;font-size:clamp(27px,2.3vw,34px)}
+.mdhi-products-page .mdhi-mobile-accordion > details > summary {font-size:16px}
+.mdhi-products-page .mdhi-category-button__number {font-size:23px}
+.mdhi-products-page .mdhi-category-button__arrow {font-size:24px}
+.mdhi-products-page .mdhi-category-menu__eyebrow {color:#ebca89}
+.mdhi-products-page .mdhi-category-button[aria-selected=false] {color:#faf8f3}
+.mdhi-products-page .mdhi-category-button[aria-selected=false] .mdhi-category-button__number {color:#ebca89}
+.mdhi-products-page .mdhi-category-button:active span {color:#171c1e}
+.mdhi-products-page .mdhi-mobile-accordion summary span {color:inherit}
+@media(min-width:768px) {
+  .mdhi-products-page .mdhi-structural-explorer {grid-template-columns:clamp(320px,35%,420px) minmax(0,1fr)}
+  .mdhi-products-page .mdhi-category-menu {padding:40px clamp(14px,1.6vw,24px) 32px}
+  .mdhi-products-page .mdhi-detail-panel {padding:clamp(24px,3vw,44px)}
+  .mdhi-products-page .mdhi-category-button {height:auto;min-height:96px;padding:20px 14px;gap:12px}
 }

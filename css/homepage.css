@@ -48,7 +48,7 @@
 
 /* Homepage below the slider */
 .works {
-  --ink:#192328; --gold:#d6af60; --brass:#785820; --paper:#faf9f5;
+  --ink:var(--mdhi-deep-blue); --gold:#d6af60; --brass:#785820; --paper:var(--mdhi-paper);
   --space:clamp(38px,4.4vw,68px);
   font-family:var(--mdhi-font);color:var(--ink);background:var(--paper);clear:both;
 }
@@ -63,6 +63,7 @@
 .works img {width:100%;height:100%;object-fit:cover;display:block}
 .works-image {overflow:hidden}
 .works section {padding-top:var(--space)}
+.works > section + section {margin-top:calc(var(--space) * .7);padding-top:calc(var(--space) * .7);border-top:1px solid #d6d1c5}
 
 /* Company and proof points */
 .works-profile {display:grid;grid-template-columns:44fr 51fr;align-items:center;gap:clamp(24px,3vw,44px) 5%}
@@ -74,10 +75,10 @@
 .works .works-action {display:inline-grid;place-items:center;background:var(--gold);color:#13191b;width:208px;min-height:54px;margin-top:28px;font-size:15px;font-weight:700}
 .works .works-action:is(:hover,:focus-visible) {background:var(--ink);color:white}
 .works .works-action:active {background:#f2cf88;color:#111}
-.works-profile dl {grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4%;padding:24px 0;border-block:1px solid #d6d3c9}
-.works-profile dt {font-size:14px;color:var(--brass);font-weight:600}
-.works-profile dd {font-size:clamp(21px,2vw,30px);font-weight:600;line-height:1.22;letter-spacing:-.025em;margin-top:10px}
-.works-profile dl p {margin-top:8px;font-size:15px;line-height:1.5;text-wrap:pretty}
+.works-profile dl {grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4%;padding:clamp(22px,3vw,40px);background:var(--mdhi-deep-blue);color:white}
+.works-profile dt {font-size:15px;color:#ebca89;font-weight:600}
+.works-profile dd {color:#fff;font-size:clamp(21px,2vw,30px);font-weight:600;line-height:1.22;letter-spacing:-.025em;margin-top:10px}
+.works-profile dl p {color:#e1e9ef;margin-top:8px;font-size:15px;line-height:1.5;text-wrap:pretty}
 .works-profile dl>div {display:grid;grid-template-rows:subgrid;grid-row:span 3}
 .works-profile dl {row-gap:0}
 @media(max-width:620px) {.works-profile dl>div {display:block;grid-row:auto}}

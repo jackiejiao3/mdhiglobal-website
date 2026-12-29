@@ -1,6 +1,8 @@
 
 /* Shared MDHI visual tokens; loaded after page styles. */
 :root {
+  --mdhi-deep-blue: #162f46;
+  --mdhi-paper: #f3f1ec;
  --mdhi-header:#1f1f1b; --mdhi-nav-text:#e6dcc7; --mdhi-nav-hover:#c6a15b; --mdhi-nav-active:#c6a15b;
  --mdhi-dropdown:#242622; --mdhi-dropdown-text:#f7f4ec;
  --mdhi-primary:#c6a15b; --mdhi-primary-text:#171717; --mdhi-primary-hover:#d8b878;
@@ -8,6 +10,7 @@
  --mdhi-heading:#142a3b; --mdhi-body:#303a40; --mdhi-muted:#59636a; --mdhi-accent:#b89552;
  --mdhi-font:'Open Sans',Arial,sans-serif;
 }
+body, body .site-wrapper, body .about-mdhi, body .faq-page {background-color:var(--mdhi-paper)}
 body { font-family:var(--mdhi-font); color:var(--mdhi-body); }
 .header-section { background:var(--mdhi-header) !important; }
  .header-section #menu>ul.navbar-nav>li>a {
@@ -134,7 +137,7 @@ footer p,footer a { font-family:var(--mdhi-font) !important; font-size:14px !imp
 
 /* Editorial pages share the existing type and enquiry components. */
 .editorial {
-  --paper:#f5f3ed; --ink:#171d20; --gold:#d6b572;
+  --paper:var(--mdhi-paper); --ink:#171d20; --gold:#d6b572;
   background:var(--paper); color:var(--ink); clear:both;
 }
 .ed-wrap {width:min(1280px,90%);margin-inline:auto}
