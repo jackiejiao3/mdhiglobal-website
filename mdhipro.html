@@ -44,7 +44,8 @@ Purchase Now: https://themeforest.net/user/gsrthemes9
     <meta name="author" content="Modern Heavy Industries" />
     <meta name="robots" content="index, follow" />
     <meta name="content-language" content="en" />
-    <script type="application/ld+json">
+
+<script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@graph": [
@@ -72,234 +73,39 @@ Purchase Now: https://themeforest.net/user/gsrthemes9
       ]
     }
     </script>
-<style>
-:root {
-    --mdhi-navy: #1f1f1b;
-    --mdhi-blue: #005db4;
-    --mdhi-yellow: #cc9933;
-    --mdhi-ink: #1f1f1b;
-    --mdhi-muted: #727272;
-    --mdhi-line: #e4e4e4;
-    --mdhi-soft: #f5f5f5;
-    --mdhi-white: #ffffff;
-}
+<link rel="stylesheet" href="css/catalogue.css">
 
-.mdhi-products-page, .mdhi-products-page * { box-sizing: border-box; }
-.mdhi-products-page { display: block; clear: both; width: 100%; color: var(--mdhi-ink); background: var(--mdhi-white); font-family: 'Open Sans', sans-serif; }
-.mdhi-products-page a { transition: color .2s ease, background .2s ease, border-color .2s ease, transform .2s ease; }
-.mdhi-page-container { width: min(1180px, calc(100% - 40px)); margin: 0 auto; }
-.mdhi-eyebrow { margin: 0 0 14px; color: var(--mdhi-yellow); font-size: 12px; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; }
-.mdhi-section-heading { max-width: 760px; margin-bottom: 38px; }
-.mdhi-section-heading h2 { margin: 0 0 14px; color: var(--mdhi-blue); font-size: clamp(30px, 4vw, 46px); line-height: 1.12; font-weight: 800; }
-.mdhi-section-heading p { margin: 0; color: var(--mdhi-muted); font-size: 17px; line-height: 1.75; }
-
-.mdhi-hero { position: relative; clear: both; width: 100%; overflow: hidden; padding: 108px 0 82px; background: linear-gradient(90deg, rgba(4,21,38,.45) 0%, rgba(4,21,38,.24) 48%, rgba(4,21,38,.05) 100%), url('images/products-hero-working.webp') center 45% / cover no-repeat; }
-.mdhi-hero:after { content: ""; position: absolute; right: -80px; bottom: -170px; width: 510px; height: 510px; border: 80px solid rgba(255,255,255,.04); border-radius: 50%; }
-.mdhi-hero__inner { position: relative; z-index: 1; max-width: 880px; }
-.mdhi-hero h1 { margin: 0 0 24px; color: #fff; font-size: clamp(40px, 6vw, 68px); line-height: 1.04; font-weight: 800; letter-spacing: -.025em; }
-.mdhi-hero__lead { max-width: 760px; margin: 0 0 34px; color: rgba(255,255,255,.78); font-size: 19px; line-height: 1.72; }
-.mdhi-jump-links { display: flex; flex-wrap: wrap; gap: 12px; }
-.mdhi-jump-links a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 19px; border: 1px solid rgba(255,255,255,.34); border-radius: 3px; color: #fff; font-size: 13px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; }
-.mdhi-jump-links a:first-child { border-color: var(--mdhi-yellow); background: var(--mdhi-yellow); color: var(--mdhi-navy); }
-.mdhi-jump-links a:hover { border-color: #fff; background: #fff; color: var(--mdhi-navy); }
-
-.mdhi-product-lines { padding: 88px 0; }
-.mdhi-line-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
-.mdhi-line-card { position: relative; min-height: 290px; padding: 28px 26px; border: 1px solid var(--mdhi-line); border-top: 5px solid var(--mdhi-navy); background: #fff; box-shadow: 0 14px 38px rgba(21,45,66,.07); }
-.mdhi-line-card--primary { border-top-color: var(--mdhi-yellow); background: var(--mdhi-navy); color: #fff; }
-.mdhi-line-card__number { display: block; margin-bottom: 38px; color: #9aa9b5; font-size: 13px; font-weight: 800; letter-spacing: .12em; }
-.mdhi-line-card--primary .mdhi-line-card__number { color: var(--mdhi-yellow); }
-.mdhi-line-card h3 { margin: 0 0 14px; color: var(--mdhi-blue); font-size: 23px; line-height: 1.25; font-weight: 800; }
-.mdhi-line-card--primary h3 { color: #fff; }
-.mdhi-line-card p { margin: 0 0 28px; color: var(--mdhi-muted); font-size: 14px; line-height: 1.65; }
-.mdhi-line-card--primary p { color: rgba(255,255,255,.7); }
-.mdhi-line-card__link { position: absolute; left: 26px; bottom: 26px; color: var(--mdhi-yellow); font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
-.mdhi-line-card--primary .mdhi-line-card__link { color: var(--mdhi-yellow); }
-.mdhi-line-card:hover { transform: translateY(-4px); box-shadow: 0 18px 44px rgba(21,45,66,.12); }
-
-.mdhi-structural { padding: 90px 0; background: var(--mdhi-soft); scroll-margin-top: 90px; }
-.mdhi-project-gallery { position: relative; margin: 0 0 28px; overflow: hidden; border: 0; background: #fff; box-shadow: 0 14px 38px rgba(21,45,66,.07); }
-.mdhi-project-gallery__track { display: flex; transition: transform .55s ease; }
-.mdhi-project-gallery__slide { position: relative; flex: 0 0 100%; margin: 0; aspect-ratio: 16 / 7; overflow: hidden; }
-.mdhi-project-gallery__slide img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; }
-.mdhi-project-gallery__caption { position: absolute; right: 0; bottom: 0; left: 0; margin: 0; padding: 26px 88px 22px 28px; background: linear-gradient(transparent, rgba(10,31,49,.88)); color: #fff; font-size: 14px; font-weight: 700; line-height: 1.45; }
-.mdhi-project-gallery__controls { position: absolute; right: 18px; bottom: 16px; display: flex; gap: 8px; }
-.mdhi-project-gallery__button { display: grid; width: 38px; height: 38px; place-items: center; border: 1px solid rgba(255,255,255,.72); border-radius: 50%; background: rgba(10,31,49,.62); color: #fff; font: inherit; font-size: 22px; line-height: 1; cursor: pointer; }
-.mdhi-project-gallery__button:hover, .mdhi-project-gallery__button:focus-visible { border-color: var(--mdhi-yellow); background: var(--mdhi-yellow); color: var(--mdhi-navy); outline: none; }
-.mdhi-project-gallery__dots { position: absolute; bottom: 16px; left: 24px; display: flex; gap: 7px; }
-.mdhi-project-gallery__dot { width: 9px; height: 9px; padding: 0; border: 1px solid #fff; border-radius: 50%; background: transparent; cursor: pointer; }
-.mdhi-project-gallery__dot[aria-current="true"] { background: var(--mdhi-yellow); border-color: var(--mdhi-yellow); }
-.mdhi-structural-explorer { display: grid; grid-template-columns: minmax(250px, .82fr) minmax(0, 1.7fr); border: 1px solid var(--mdhi-line); background: #fff; box-shadow: 0 14px 38px rgba(21,45,66,.07); }
-.mdhi-category-menu { padding: 14px; background: var(--mdhi-navy); }
-.mdhi-category-button { display: flex; width: 100%; gap: 13px; align-items: flex-start; padding: 17px 14px; border: 0; border-bottom: 1px solid rgba(255,255,255,.13); background: transparent; color: rgba(255,255,255,.76); font: inherit; font-size: 14px; font-weight: 700; line-height: 1.4; text-align: left; cursor: pointer; }
-.mdhi-category-button:hover, .mdhi-category-button:focus-visible { color: #fff; background: rgba(255,255,255,.08); outline: none; }
-.mdhi-category-button[aria-selected="true"] { background: var(--mdhi-yellow); color: var(--mdhi-navy); }
-.mdhi-category-button__number { flex: 0 0 auto; color: var(--mdhi-yellow); font-size: 12px; font-weight: 800; letter-spacing: .1em; }
-.mdhi-category-button[aria-selected="true"] .mdhi-category-button__number { color: var(--mdhi-navy); }
-.mdhi-detail-panel { padding: 34px; }
-.mdhi-detail-panel[hidden] { display: none; }
-.mdhi-detail-image { display: block; width: 100%; aspect-ratio: 16 / 7; margin: 0 0 26px; object-fit: cover; background: #e8edf0; }
-.mdhi-detail-panel h3 { margin: 0 0 12px; color: var(--mdhi-blue); font-size: clamp(25px, 3vw, 34px); line-height: 1.18; font-weight: 800; }
-.mdhi-detail-intro { margin: 0 0 25px; color: var(--mdhi-muted); font-size: 16px; line-height: 1.7; }
-.mdhi-detail-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-areas: "examples fabrication" "applications fabrication"; gap: 24px; align-items: stretch; }
-.mdhi-detail-section:nth-child(1) { grid-area: examples; }
-.mdhi-detail-section:nth-child(2) { grid-area: fabrication; min-height: 100%; }
-.mdhi-detail-section:nth-child(3) { grid-area: applications; }
-.mdhi-detail-section { padding: 18px; border: 1px solid var(--mdhi-line); background: #fafbfb; }
-.mdhi-detail-section--features { grid-column: 1 / -1; }
-.mdhi-detail-panel h4 { margin: 0 0 10px; color: var(--mdhi-navy); font-size: 13px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
-.mdhi-detail-list { margin: 0; padding-left: 18px; color: #425565; font-size: 14px; line-height: 1.8; }
-.mdhi-faq { grid-column: 1 / -1; margin-top: 4px; padding-top: 22px; border-top: 1px solid var(--mdhi-line); }
-.mdhi-faq summary { color: var(--mdhi-blue); font-size: 14px; font-weight: 800; cursor: pointer; }
-.mdhi-faq p { margin: 10px 0 0; color: var(--mdhi-muted); font-size: 14px; line-height: 1.7; }
-.mdhi-mobile-accordion { display: none; }
-.mdhi-tag-list { display: flex; flex-wrap: wrap; gap: 7px; margin: 0; padding: 0; list-style: none; }
-.mdhi-tag-list li { padding: 5px 9px; border: 1px solid #d7e0e6; color: #425565; font-size: 11px; line-height: 1.2; }
-
-.mdhi-cta { padding: 70px 0; border-top: 4px solid var(--mdhi-yellow); background: #cbcbcb; }
-.mdhi-cta__inner { display: flex; align-items: center; justify-content: space-between; gap: 30px; }
-.mdhi-cta h2 { max-width: 650px; margin: 0; color: var(--mdhi-navy); font-size: clamp(28px, 4vw, 42px); line-height: 1.2; font-weight: 800; }
-.mdhi-cta a { flex: 0 0 auto; display: inline-flex; align-items: center; min-height: 50px; padding: 0 24px; background: var(--mdhi-navy); color: #fff; font-size: 13px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
-.mdhi-cta a:hover { background: #fff; color: var(--mdhi-navy); }
-.legacy-product-content { display: none !important; }
-
-@media (max-width: 991px) {
-    .mdhi-line-grid { grid-template-columns: repeat(2, 1fr); }
-    .mdhi-hero { padding: 82px 0 68px; }
-}
-@media (max-width: 767px) {
-    .mdhi-page-container { width: min(100% - 28px, 1180px); }
-    .mdhi-line-grid { grid-template-columns: 1fr; }
-    .mdhi-hero { padding: 68px 0 58px; }
-    .mdhi-hero__lead { font-size: 17px; }
-    .mdhi-product-lines, .mdhi-structural { padding: 68px 0; }
-    .mdhi-structural-explorer { display: none; }
-    .mdhi-mobile-accordion { display: block; border: 1px solid var(--mdhi-line); background: #fff; }
-    .mdhi-mobile-accordion details { border-bottom: 1px solid var(--mdhi-line); }
-    .mdhi-mobile-accordion details:last-child { border-bottom: 0; }
-    .mdhi-mobile-accordion > details > summary { display: flex; gap: 12px; align-items: flex-start; padding: 17px 18px; color: var(--mdhi-navy); font-size: 14px; font-weight: 800; line-height: 1.4; cursor: pointer; }
-    .mdhi-mobile-accordion > details > summary::marker { color: var(--mdhi-yellow); }
-    .mdhi-mobile-accordion .mdhi-detail-panel { display: block; padding: 4px 18px 28px; }
-    .mdhi-mobile-accordion .mdhi-detail-panel[hidden] { display: block; }
-    .mdhi-detail-panel { padding: 24px 18px 30px; }
-    .mdhi-detail-image { aspect-ratio: 16 / 9; margin-bottom: 20px; }
-    .mdhi-project-gallery__slide { aspect-ratio: 16 / 9; }
-    .mdhi-project-gallery__caption { padding: 34px 76px 17px 18px; font-size: 12px; }
-    .mdhi-project-gallery__controls { right: 12px; bottom: 10px; }
-    .mdhi-project-gallery__dots { bottom: 13px; left: 18px; }
-    .mdhi-detail-columns { grid-template-columns: 1fr; grid-template-areas: "examples" "fabrication" "applications"; gap: 22px; }
-    .mdhi-cta__inner { align-items: flex-start; flex-direction: column; }
-}
-
-/* Structural steel detail — reference-inspired presentation */
-.mdhi-structural { padding: 34px 0; background: #edf0f2; }
-.mdhi-product-lines > .mdhi-page-container,
-.mdhi-structural > .mdhi-page-container { width: min(1180px, calc(100% - 40px)); }
-.mdhi-structural > .mdhi-page-container > .mdhi-section-heading { display: none; }
-.mdhi-structural-explorer { grid-template-columns: minmax(330px, 29%) minmax(0, 71%); overflow: hidden; border: 0; border-radius: 5px; background: #fff; box-shadow: 0 16px 44px rgba(6, 28, 49, .13); }
-.mdhi-category-menu { position: relative; display: flex; min-height: 100%; flex-direction: column; padding: 42px 34px 30px; overflow: hidden; background: linear-gradient(160deg, #072644, #041f37); }
-.mdhi-category-menu::after { content: ""; position: absolute; right: -130px; bottom: -100px; width: 360px; height: 360px; border: 54px solid rgba(255,255,255,.025); transform: rotate(35deg); pointer-events: none; }
-.mdhi-category-menu__header, .mdhi-category-menu__footer, .mdhi-category-button { position: relative; z-index: 1; }
-.mdhi-category-menu__header { margin: 0 18px 24px; }
-.mdhi-category-menu__eyebrow { margin: 0 0 11px; color: #d5a23d; font-size: 16px; font-weight: 800; letter-spacing: .02em; text-transform: uppercase; }
-.mdhi-category-menu__header h3 { margin: 0; color: #fff; font-size: clamp(23px, 1.9vw, 30px); font-weight: 700; line-height: 1.2; }
-.mdhi-category-button { align-items: center; min-height: 82px; gap: 14px; padding: 15px 14px; border-bottom-color: rgba(255,255,255,.18); border-radius: 0; color: #fff; font-size: 15px; line-height: 1.38; }
-.mdhi-category-button[aria-selected="true"] { margin: 0; border-bottom-color: transparent; border-radius: 7px; background: linear-gradient(105deg, #c8942d, #d9ac4a); color: #fff; box-shadow: 0 8px 22px rgba(0,0,0,.18); }
-.mdhi-category-button__number { min-width: 32px; color: #fff; font-size: 22px; letter-spacing: 0; }
-.mdhi-category-button[aria-selected="true"] .mdhi-category-button__number { color: #fff; }
-.mdhi-category-button__label { flex: 1 1 auto; }
-.mdhi-category-button__arrow { flex: 0 0 auto; color: rgba(255,255,255,.78); font-size: 25px; font-weight: 300; }
-.mdhi-category-menu__footer { display: flex; align-items: center; gap: 15px; margin: auto 18px 0; padding-top: 28px; border-top: 1px solid rgba(211,160,57,.7); color: #fff; font-size: 14px; font-weight: 700; line-height: 1.45; }
-.mdhi-category-menu__footer i { color: #d3a039; font-size: 34px; }
-.mdhi-category-menu__footer img { display: block; flex: 0 0 38px; width: 38px; height: 38px; object-fit: contain; }
-.mdhi-category-menu__footer small { display: block; color: rgba(255,255,255,.8); font-size: 12px; font-weight: 600; }
-.mdhi-detail-panel { padding: 38px 54px 42px; background: #fff; }
-.mdhi-detail-panel h3 { position: relative; margin: 0 0 42px; color: #071943; font-size: clamp(28px, 2.7vw, 41px); font-weight: 700; letter-spacing: -.015em; line-height: 1.16; }
-.mdhi-detail-panel h3::after { content: ""; position: absolute; left: 0; bottom: -25px; width: 67px; height: 4px; border-radius: 4px; background: #c99730; }
-.mdhi-detail-intro { max-width: 880px; margin: 0 0 26px; color: #303846; font-size: 15px; line-height: 1.7; }
-.mdhi-capability-note { margin: 0 0 26px; padding: 18px 20px; border-left: 4px solid #c99730; background: #f7f8f9; color: #303846; }
-.mdhi-capability-note h4 { margin: 0 0 6px; color: #071943; font-size: 15px; font-weight: 700; }
-.mdhi-capability-note p { margin: 0; font-size: 14px; line-height: 1.65; }
-.mdhi-project-gallery { margin-bottom: 32px; overflow: hidden; border: 0; border-radius: 10px; box-shadow: 0 8px 20px rgba(12, 31, 51, .18); }
-.mdhi-related-lines { padding: 78px 0 84px; background: #fff; }
-.mdhi-related-lines .mdhi-section-heading { max-width: 820px; margin-bottom: 30px; }
-.mdhi-related-lines .mdhi-section-heading h2 { font-size: clamp(28px, 3vw, 38px); font-weight: 700; }
-.mdhi-related-lines__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
-.mdhi-related-lines .mdhi-line-card { min-height: 270px; font-family: inherit; }
-.mdhi-related-lines .mdhi-line-card h3 { font-size: 22px; font-weight: 700; }
-.mdhi-related-lines .mdhi-line-card p { font-size: 14px; line-height: 1.7; }
-@media (max-width: 900px) { .mdhi-related-lines__grid { grid-template-columns: 1fr; } .mdhi-related-lines .mdhi-line-card { min-height: 235px; } }
-@media (max-width: 767px) { .mdhi-detail-panel h3 { font-size: 25px; } .mdhi-detail-intro { font-size: 14px; } }
-.mdhi-project-gallery__slide { aspect-ratio: 16 / 9; background: #fff; }
-.mdhi-project-gallery__caption { padding: 38px 120px 22px 30px; font-size: 14px; font-weight: 600; letter-spacing: .005em; }
-.mdhi-project-gallery__dots { bottom: 18px; left: 30px; }
-.mdhi-project-gallery__dot { width: 10px; height: 10px; }
-.mdhi-project-gallery__controls { right: 22px; bottom: 17px; gap: 14px; }
-.mdhi-project-gallery__button { width: 43px; height: 43px; background: rgba(6, 31, 54, .58); font-size: 26px; }
-.mdhi-detail-columns { gap: 20px; }
-.mdhi-detail-section { position: relative; min-height: 178px; padding: 25px 26px 23px 66px; overflow: hidden; border: 1px solid #e0e4e8; border-radius: 8px; background: #fff; box-shadow: 0 5px 14px rgba(11, 31, 51, .08); }
-.mdhi-detail-section::before { content: ""; position: absolute; top: 23px; left: 25px; width: 30px; height: 30px; background-position: center; background-repeat: no-repeat; background-size: contain; }
-.mdhi-detail-section:nth-child(1)::before { background-image: url('images/icon-modular.svg'); }
-.mdhi-detail-section:nth-child(2)::before { background-image: url('images/icon-welding.svg'); }
-.mdhi-detail-section:nth-child(3)::before { background-image: url('images/icon-industrial-buildings.svg'); }
-.mdhi-detail-section:nth-child(4)::before { background-image: url('images/icon-quality.svg'); }
-.mdhi-detail-panel h4 { color: #07152f; font-size: 15px; font-weight: 700; letter-spacing: 0; }
-.mdhi-detail-list { margin-left: -28px; padding-left: 20px; color: #283445; font-size: 13px; line-height: 1.75; }
-.mdhi-faq { margin: 0; padding: 20px 24px; border: 1px solid #e0e4e8; border-radius: 8px; background: #f8fafb; }
-.mdhi-faq summary { color: #071943; }
-
-@media (max-width: 1180px) {
-    .mdhi-structural-explorer { grid-template-columns: 330px minmax(0, 1fr); }
-    .mdhi-category-menu { padding-inline: 20px; }
-    .mdhi-detail-panel { padding: 34px 32px 38px; }
-    .mdhi-category-button { font-size: 13px; }
-}
-@media (max-width: 767px) {
-    .mdhi-structural { padding: 24px 0; }
-    .mdhi-product-lines > .mdhi-page-container,
-    .mdhi-structural > .mdhi-page-container { width: min(100% - 28px, 1180px); }
-    .mdhi-mobile-accordion { overflow: hidden; border: 0; border-radius: 8px; box-shadow: 0 12px 30px rgba(6, 28, 49, .12); }
-    .mdhi-mobile-accordion > details > summary { background: #082b4b; color: #fff; }
-    .mdhi-mobile-accordion > details[open] > summary { background: #c99730; }
-    .mdhi-mobile-accordion .mdhi-detail-panel { padding: 24px 18px 28px; }
-    .mdhi-detail-panel h3 { margin-bottom: 38px; font-size: 25px; }
-    .mdhi-detail-intro { font-size: 14px; }
-    .mdhi-project-gallery__slide { aspect-ratio: 16 / 10; }
-    .mdhi-detail-section { min-height: 0; padding-left: 60px; }
-}
-</style>
-    
     <title>Structural Steel Products | Modern Heavy Industries (Taicang) Co., Ltd.</title>
-    
+
     <!-- Favicon --> 
 	<link rel="shortcut icon" href="images/favicon.ico">
-    
+
     <!-- Bootstrap -->
     <link href="css/bootstrap/bootstrap.min.css" rel="stylesheet">
-    
+
 	<!--[if lt IE 9]>
       <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
       <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
     <![endif]-->
-    
+
     <!-- ######### CSS STYLES ######### -->
 	<link rel="stylesheet" href="css/reset.css" type="text/css" />
 	<link rel="stylesheet" href="css/style.css" type="text/css" />
-    
+
     <!-- font icons -->
     <link rel="stylesheet" href="css/font-awesome/css/font-awesome.min.css">
 	<link rel="stylesheet" type="text/css" href="css/simpleline-icons/css/simple-line-icons.css" media="screen" />
     <link rel="stylesheet" href="css/et-linefont/etlinefont.css">
-    
+
     <!-- animations -->
     <link href="js/animations/aos.css" rel="stylesheet" type="text/css" media="all" />
-    
+
     <!-- responsive devices styles -->
 	<link rel="stylesheet" media="screen" href="css/responsive-leyouts.css" type="text/css" />
-        
+
     <!-- mega navigation menu -->
     <link rel="stylesheet" href="js/megamenu/stylesheets/screen.css">
-    
+
     <link rel="stylesheet" type="text/css" href="js/progressbar/pbar.css">
 <link rel="stylesheet" href="css/group-header.css">
 <link rel="stylesheet" href="css/contact-cta.css">
@@ -307,6 +113,9 @@ Purchase Now: https://themeforest.net/user/gsrthemes9
 <script defer src="js/cookies.js"></script>
 <link rel="canonical" href="https://mdhiglobal.com/mdhipro.html">
 <link rel="stylesheet" href="css/mdhi-theme.css">
+<link rel="stylesheet" href="css/home-visual.css">
+
+<link rel="stylesheet" href="css/site-directory.css">
 </head>
 
 
@@ -326,7 +135,7 @@ Purchase Now: https://themeforest.net/user/gsrthemes9
 
     <div class="less4">
 
-        
+
 
         <div class="col-md-6 col-sm-4 col-xs-4 padding-top-bottom18">
 
@@ -338,33 +147,33 @@ Purchase Now: https://themeforest.net/user/gsrthemes9
 
         </div><!--end left-->
 
-        
+
 
         <div class="col-md-6 col-sm-8 col-xs-8 nopadding">
 
           <ul class="none two right padding-top-bottom18">
 
-              
+
 
               <li><a class="modern-group-link" href="https://modernhig.com/" target="_blank" rel="noopener noreferrer">Modern Group <span aria-hidden="true">&#8599;</span></a></li>
               <li><h6 class="small2 margin-top1 font-weight4 margin-right2"><a href="mailto:info@mdhiglobal.com" class="sty4"><i class="fa fa-envelope"></i>&nbsp; info@mdhiglobal.com</a></h6></li>
-              
+
 
               <li class="group-social-icons">
-                <a href="https://www.facebook.com/modernheavy/"><i class="fa fa-facebook icon-border-gray size5" aria-hidden="true"></i></a>
-                <a class="social-x-link" href="https://x.com/MHI_Global" aria-label="Follow Modern Heavy Industries on X"><span class="social-x-mark" aria-hidden="true">X</span></a>
-                <a href="https://www.linkedin.com/company/modern-heavy-industries-mhi-/"><i class="fa fa-linkedin icon-border-gray size5" aria-hidden="true"></i></a>
+                <a href="https://www.facebook.com/modernheavy/" target="_blank" rel="noopener noreferrer" aria-label="Visit Modern Heavy Industries on Facebook"><i class="fa fa-facebook icon-border-gray size5" aria-hidden="true"></i></a>
+                <a class="social-x-link" href="https://x.com/MHI_Global" aria-label="Follow Modern Heavy Industries on X" target="_blank" rel="noopener noreferrer"><span class="social-x-mark" aria-hidden="true">X</span></a>
+                <a href="https://www.linkedin.com/company/modern-heavy-industries-group" target="_blank" rel="noopener noreferrer" aria-label="Visit Modern Heavy Industries on LinkedIn"><i class="fa fa-linkedin icon-border-gray size5" aria-hidden="true"></i></a>
               </li>
 
-              
 
-              
+
+
 
             </ul>
 
         </div><!--end right-->
 
-        
+
 
     </div>
 
@@ -403,22 +212,16 @@ Purchase Now: https://themeforest.net/user/gsrthemes9
 
             <ul class="nav navbar-nav">
 
-              <li class="active"> <a href="index.html">HOME</a><span class="arrow"></span>
+              <li> <a href="index.html">HOME</a></li>
 
-                <ul class="dm-align-2">
 
-                </ul>
-
-              </li>
-              
-
-              <li class="active"> <a href="#">COMPANY</a><span class="arrow"></span>
+              <li> <a href="abtmdhi.html">COMPANY</a><span class="arrow"></span>
 
                 <ul class="dm-align-2">
 
                   <li> <a href="abtmdhi.html">ABOUT MDHI</a></li>
 
-                  
+
 
                   <li> <a href="mdhisvc.html">PROJECT DELIVERY</a></li>
 
@@ -431,40 +234,23 @@ Purchase Now: https://themeforest.net/user/gsrthemes9
                 </ul>
 
               </li>
-              
-              
-              <li class="active is-current-nav"> <a href="mdhipro.html">PRODUCTS</a><span class="arrow"></span>
 
-                <ul class="dm-align-2">
 
-                </ul>
+              <li class="active is-current-nav"> <a aria-current="true" href="mdhipro.html">PRODUCTS</a></li>
 
-              </li>
-              
-              
-               <li class="active"> <a href="mdhiproje.html">PROJECTS</a><span class="arrow"></span>
 
-                <ul class="dm-align-2">
+               <li> <a href="mdhiproje.html">PROJECTS</a></li>
 
-                </ul>
 
-              </li>
-                
 
-				 
-                
-             
-             <li class="active"> <a href="medi.html">MEDIA</a> <span class="arrow"></span>
 
-                <ul class="dm-align-2">
-               </ul>
 
-              </li>
-              
+             <li> <a href="medi.html">MEDIA</a> </li>
 
-              
 
-              <li class="active contact-nav"> <a href="mdhicont.html">CONTACT</a><button type="button" class="arrow contact-nav-toggle" aria-label="Toggle contact menu" aria-expanded="false" aria-controls="contact-submenu"></button>
+
+
+              <li class="contact-nav"> <a href="mdhicont.html">CONTACT</a><button type="button" class="arrow contact-nav-toggle" aria-label="Toggle contact menu" aria-expanded="false" aria-controls="contact-submenu"></button>
                 <ul class="dm-align-2" id="contact-submenu">
                   <li><a href="mdhicont.html">Contact &amp; Enquiries</a></li>
                   <li><a href="faq.html">FAQ</a></li>
@@ -497,12 +283,12 @@ Purchase Now: https://themeforest.net/user/gsrthemes9
   <section class="mdhi-hero" aria-labelledby="products-title">
     <div class="mdhi-page-container">
       <div class="mdhi-hero__inner">
-        <p class="mdhi-eyebrow">MDHI / Structural Steel Products</p>
-        <h1 id="products-title">Structural steel.<br>Made for your project.</h1>
-        <p class="mdhi-hero__lead">Modern Heavy Industries (Taicang) Co., Ltd. (MDHI) fabricates structural steel, platework and preassembled steel packages at our Taicang manufacturing base. Explore seven product categories and the fabrication scope relevant to your project.</p>
+        <p class="mdhi-eyebrow">Structural Steel &amp; Platework</p>
+        <h1 id="products-title">Built for the world's most demanding projects.</h1>
+        <p class="mdhi-hero__lead">Four specialized product lines. One integrated group. From heavy structural steel and integrated modular systems to advanced air-cooled heat exchangers and HRSG modules, we help global project teams simplify complex supply.</p>
         <nav class="mdhi-jump-links" aria-label="Page sections">
-          <a href="#structural-steel">Explore 7 product categories</a>
-          <a href="mdhicont.html">Discuss your steel package</a>
+          <a href="#structural-steel">Explore product lines</a>
+          <a href="#structural-steel">Structural steel</a>
         </nav>
       </div>
     </div>
@@ -510,7 +296,8 @@ Purchase Now: https://themeforest.net/user/gsrthemes9
 
 
 
-  <section class="mdhi-structural" id="structural-steel" aria-labelledby="structural-title">
+
+<section class="mdhi-structural" id="structural-steel" aria-labelledby="structural-title">
     <div class="mdhi-page-container">
       <div class="mdhi-section-heading">
         <p class="mdhi-eyebrow">MDHI fabrication scope</p>
@@ -519,7 +306,7 @@ Purchase Now: https://themeforest.net/user/gsrthemes9
       </div>
 
       <div class="mdhi-structural-explorer" data-structural-explorer>
-        <div class="mdhi-category-menu" role="tablist" aria-label="Structural steel categories">
+        <div class="mdhi-category-menu" role="tablist" aria-orientation="vertical" aria-label="Structural steel categories">
           <div class="mdhi-category-menu__header"><p class="mdhi-category-menu__eyebrow">Structural Steel</p><h3>Our 7 Product Categories</h3></div>
           <button class="mdhi-category-button" type="button" role="tab" id="category-tab-01" aria-controls="category-panel-01" aria-selected="true"><span class="mdhi-category-button__number">01</span><span class="mdhi-category-button__label">Industrial Buildings &amp; Process Structures</span><span class="mdhi-category-button__arrow" aria-hidden="true">›</span></button>
           <button class="mdhi-category-button" type="button" role="tab" id="category-tab-02" aria-controls="category-panel-02" aria-selected="false"><span class="mdhi-category-button__number">02</span><span class="mdhi-category-button__label">Pipe Racks, Cable Racks &amp; Utility Support Structures</span><span class="mdhi-category-button__arrow" aria-hidden="true">›</span></button>
@@ -653,16 +440,16 @@ Purchase Now: https://themeforest.net/user/gsrthemes9
   <section class="mdhi-related-lines" aria-labelledby="related-product-lines-title">
     <div class="mdhi-page-container">
       <div class="mdhi-section-heading">
-        <p class="mdhi-eyebrow">Additional Modern Group capabilities</p>
-        <h2 id="related-product-lines-title">Explore other Modern Group product lines</h2>
-        <p>For capabilities provided by MMEC and MEEM, please refer to their dedicated product websites below.</p>
+        <p class="mdhi-eyebrow">Additional Modern Group Capabilities</p>
+        <h2 id="related-product-lines-title">Explore Our Other Product Lines</h2>
+        <p>For integrated modular systems, air-cooled heat exchangers and HRSG modules, please refer to the dedicated product websites below.</p>
       </div>
       <div class="mdhi-related-lines__grid">
         <a class="mdhi-line-card" href="https://www.mmecglobal.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit the MMEC website for Integrated Modular Systems">
           <span class="mdhi-line-card__number">02 / MMEC</span>
           <h3>Integrated Modular Systems</h3>
           <p>Integrated structural, piping, E&amp;I and modular construction solutions with direct heavy-lift port access.</p>
-          <span class="mdhi-line-card__link">Visit MMEC website &nearr;</span>
+          <span class="mdhi-line-card__link">Visit MMEC Website &nearr;</span>
         </a>
         <a class="mdhi-line-card" href="https://www.m-energy.com/air-cooled.html" target="_blank" rel="noopener noreferrer" aria-label="View MEEM air-cooled heat exchanger solutions">
           <span class="mdhi-line-card__number">03 / MEEM</span>
@@ -681,7 +468,20 @@ Purchase Now: https://themeforest.net/user/gsrthemes9
   </section>
 
 
-<section class="mdhi-product-lines"><div class="mdhi-page-container"><p><a href="faq.html">Read the MDHI frequently asked questions</a></p></div></section>
+<section class="project-route" aria-label="Project Enquiries">
+  <div class="route-inner">
+    <div class="route-copy">
+      <p class="mh-eyebrow">Project Enquiries</p>
+      <h2>Questions Before Sending Your Enquiry?</h2>
+      <p>Review fabrication scope, quotation requirements, inspection, packing and delivery.</p>
+      <a class="route-project" href="mdhiproje.html">View Projects by Industry</a>
+    </div>
+    <div class="route-actions">
+      <a href="faq.html">Read the MDHI FAQ</a>
+      <a href="mdhicont.html">Contact MDHI</a>
+    </div>
+  </div>
+</section>
 </main>
 
 <div class="legacy-product-content" aria-hidden="true">
@@ -714,42 +514,42 @@ Purchase Now: https://themeforest.net/user/gsrthemes9
  <a href="#mymodalpg" data-toggle="modal"><button style="width:30%">PLATE GIRDERS</button></a>
   </div>
   <br /><br /><br />
-  
+
   <div class="btn-group" style="width:100%">
  <a href="#mymodalbc" data-toggle="modal"><button style="width:30%">WELDED BOX COLUMNS</button></a>
  <a href="#mymodalhr" data-toggle="modal"><button style="width:30%">HIGH-RISE BUILDING STEEL</button></a>
  <a href="#mymodalcs" data-toggle="modal"><button style="width:30%">COMPLEX STEEL ASSEMBLIES</button></a>
   </div>
   <br /><br /><br />
-  
+
   <div class="btn-group" style="width:100%">
  <a href="#mymodalar" data-toggle="modal"><button style="width:30%">ARCHITECTURAL STEEL STRUCTURES</button></a>
  <a href="#mymodalpl" data-toggle="modal"><button style="width:30%">MECHANICAL PLATEWORK</button></a>
  <a href="#mymodaltv" data-toggle="modal"><button style="width:30%">TANKS & VESSELS</button></a>
   </div>
   <br /><br /><br />
-  
+
   <div class="btn-group" style="width:100%">
  <a href="#mymodalsc" data-toggle="modal"><button style="width:30%">STACK & CHIMNEY</button></a>
  <a href="#mymodaldc" data-toggle="modal"><button style="width:30%">DUCTS & CASING</button></a>
  <a href="#mymodalil" data-toggle="modal"><button style="width:30%">INSULATION & LINERS</button></a>
   </div>
   <br /><br /><br />
-  
+
   <div class="btn-group" style="width:100%">
  <a href="#mymodalbu" data-toggle="modal"><button style="width:30%">BULK CONVEYORS</button></a>
  <a href="#mymodalmo" data-toggle="modal"><button style="width:30%">MARINE & OFFSHORE</button></a>
  <a href="#mymodalmc" data-toggle="modal"><button style="width:30%">MODULAR CONSTRUCTION</button></a>
   </div>
   <br /><br /><br />
-  
+
   <div class="btn-group" style="width:100%">
  <a href="#mymodalpp" data-toggle="modal"><button style="width:30%">PROCESS PIPING</button></a>
  <a href="#mymodalst" data-toggle="modal"><button style="width:30%">STRUCTURAL TUBE</button></a>
  <a href="#mymodallt" data-toggle="modal"><button style="width:30%">LIFTING & TESTING</button></a>
   </div>
   <br /><br /><br />
-  
+
   <div class="btn-group" style="width:100%">
  <a href="#mymodalap" data-toggle="modal"><button style="width:30%">ACCESS PLATFORMS</button></a>
  <a href="#mymodalsg" data-toggle="modal"><button style="width:30%">STEEL GRATING</button></a>
@@ -772,17 +572,32 @@ Purchase Now: https://themeforest.net/user/gsrthemes9
 
 
 
-<section class="site-contact-cta" aria-label="Project enquiries"><div class="site-contact-cta__inner"><h2>Have a structural steel package to discuss?</h2><a href="mdhicont.html">Contact Us <span aria-hidden="true">&rarr;</span></a></div></section>
-<footer class="bg-color-black">
-
-<div class="container-fulid bg-color-black box-shadow16 text-center padding-top2"><p class="roboto white opacity5">&copy; 2017&ndash;<span data-copyright-year>2026</span> Modern Heavy Industries (Taicang) Co., Ltd. All rights reserved.</p></div>
 
 </div>
-
 </div>
-
-<p class="site-footer-address">169 Longjiang Road, Taicang Port Development Zone, Taicang, Jiangsu 215433, China</p>
-<div class="privacy-links"><a href="faq.html">FAQ</a> <a href="privacy.html">Privacy Policy</a> <a href="#cookie-preferences" id="cookie-settings">Cookie Settings</a></div>
+<footer class="works-footer">
+  <div class="works-width">
+    <div class="works-directory">
+      <div><a href="index.html"><img src="images/logo-white.png" alt="Modern Group" loading="lazy"></a>
+        <p>Modern Heavy Industries (Taicang) Co., Ltd. (MDHI) fabricates structural steel and platework in Taicang, China.</p>
+      </div>
+      <nav aria-label="Footer"><h2>Explore MDHI</h2>
+        <a href="abtmdhi.html">About MDHI</a>
+        <a href="mdhipro.html">Products</a>
+        <a href="mdhiproje.html">Projects</a>
+      </nav>
+      <div><h2><a href="mdhicont.html">Contact MDHI</a></h2><address>
+        <a href="mailto:info@mdhiglobal.com">info@mdhiglobal.com</a>
+        <a href="tel:+8651282780668">+86 512 8278 0668</a>
+        <p>169 Longjiang Road, Taicang Port Development Zone, Taicang, Jiangsu 215433, China</p>
+      </address></div>
+    </div>
+    <div class="works-legal">
+      <p>&copy; 2017&ndash;<span data-copyright-year>2026</span> Modern Heavy Industries (Taicang) Co., Ltd. All rights reserved.</p>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="#cookie-preferences" id="cookie-settings">Cookie Settings</a>
+    </div>
+  </div>
 </footer><!-- end footer -->
 
 <a href="#" class="scrollup">Scroll</a><!-- end scroll to top of the page-->
@@ -1473,7 +1288,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
     function selectTab(tab) {
       var panelId = tab.getAttribute('aria-controls');
-      tabs.forEach(function (item) { item.setAttribute('aria-selected', String(item === tab)); });
+      tabs.forEach(function (item) { item.tabIndex = item === tab ? 0 : -1; item.setAttribute('aria-selected', String(item === tab)); });
       panels.forEach(function (panel) { panel.hidden = panel.id !== panelId; });
     }
 
@@ -1488,11 +1303,18 @@ document.addEventListener('DOMContentLoaded', function () {
       });
     });
 
+    selectTab(tabs[0]);
+    var requested = /^#category-(0[1-7])$/.exec(window.location.hash);
+    if (requested) {
+      var selectedIndex = Number(requested[1]) - 1;
+      selectTab(tabs[selectedIndex]);
+      explorer.id = 'category-' + requested[1];
+    }
     if (mobile) {
       tabs.forEach(function (tab, index) {
         var sourcePanel = document.getElementById(tab.getAttribute('aria-controls'));
         var details = document.createElement('details');
-        details.open = index === 0;
+        details.open = requested ? index === selectedIndex : index === 0;
         var summary = document.createElement('summary');
         var tabLabel = tab.querySelector('.mdhi-category-button__label');
         summary.textContent = tabLabel ? tabLabel.textContent : tab.textContent.replace(/^\s*\d+\s*/, '');
@@ -1503,8 +1325,26 @@ document.addEventListener('DOMContentLoaded', function () {
         details.appendChild(summary);
         details.appendChild(copy);
         mobile.appendChild(details);
+
       });
     }
+    function openLinkedCategory() {
+      var match = /^#category-(0[1-7])$/.exec(window.location.hash);
+      if (!match) return;
+      var index = Number(match[1]) - 1;
+      selectTab(tabs[index]);
+      explorer.removeAttribute('id');
+      if (mobile) Array.prototype.forEach.call(mobile.children, function (item) { item.removeAttribute('id'); });
+      var destination = explorer;
+      if (mobile && window.getComputedStyle(mobile).display !== 'none') {
+        destination = mobile.children[index];
+        destination.open = true;
+      }
+      destination.id = 'category-' + match[1];
+      destination.scrollIntoView({block:'start'});
+    }
+    window.addEventListener('hashchange', openLinkedCategory);
+    openLinkedCategory();
   });
 
   document.querySelectorAll('[data-project-gallery]').forEach(initializeProjectGallery);

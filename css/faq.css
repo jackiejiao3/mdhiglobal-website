@@ -2,7 +2,7 @@
 .faq-page {clear:both;background:#f5f3ee;color:#1d2933;font-family:'Open Sans',sans-serif}
 .faq-container,.faq-hero-inner {width:min(1180px,calc(100% - 48px));margin:auto}
 .faq-hero {position:relative;min-height:530px;display:flex;align-items:center;background:#111d26;color:white;overflow:hidden}
-.faq-hero>img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:55% 50%}
+.faq-hero>img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:55% 70%}
 .faq-hero:after {content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,19,29,.92),rgba(7,19,29,.62) 48%,rgba(7,19,29,0) 80%)}
 .faq-hero-inner {position:relative;z-index:1;padding:90px 0}
 .faq-eyebrow {color:#c99730;font-size:12px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;margin:0 0 18px}

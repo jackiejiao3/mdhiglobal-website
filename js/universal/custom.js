@@ -95,7 +95,7 @@
 	
 	// scroll slider
 	$(function(){
-		$("#scrollslider").scrollSlider();
+		if ($.fn.scrollSlider && $("#scrollslider").length) $("#scrollslider").scrollSlider();
 	})
 	
 

@@ -3,7 +3,12 @@
 	if($('.top-bar').length>0)
 		var t = $('.top-bar').height();
 	else t=0;
-	$('.header-section .arrow:not(.contact-nav-toggle)').click(function(){
+	// Clear click-open menus on sibling navigation, including touch and keyboard.
+    $('#menu > ul > li').on('pointerenter focusin', function () {
+        $(this).siblings('.hover').removeClass('hover')
+            .children('.contact-nav-toggle').attr('aria-expanded', 'false');
+    });
+    $('.header-section .arrow:not(.contact-nav-toggle)').click(function(){
 
 		if($(this).parent().hasClass('hover')){
 			$(this).parent().removeClass("hover");
@@ -51,7 +56,7 @@
 	});
 	$('.close-btn').click(function(){
 		$('.search-parent').removeClass("active");
-		$('#menu li').removeClass("hover");
+		$('#menu li').removeClass('hover').children('.contact-nav-toggle').attr('aria-expanded', 'false');
 		$('.cart-parent').removeClass("active");
 
 
