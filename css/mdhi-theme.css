@@ -284,3 +284,6 @@ section.project-route {
   .about-mdhi .route-project span {transition:transform .2s}
   .about-mdhi .route-project:hover span {transform:translateX(4px)}
 }
+
+/* Keep FAQ destination headings visible below the pinned navigation. */
+#mdhi-facilities, #certificates, #quality-assurance-pathway { scroll-margin-top: 120px; }
